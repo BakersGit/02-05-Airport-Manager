@@ -7,8 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		5D4F7CC62C4E74BB00324F7A /* structs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4F7CC52C4E74BB00324F7A /* structs.swift */; };
-		5D4F7CC82C4E779F00324F7A /* arrays and Dicts..swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4F7CC72C4E779F00324F7A /* arrays and Dicts..swift */; };
+		5D4F7CCA2C4E7EDA00324F7A /* Class & Struct.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4F7CC92C4E7EDA00324F7A /* Class & Struct.swift */; };
+		5D4F7CCC2C4E7F1200324F7A /* Arrays & Dictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4F7CCB2C4E7F1200324F7A /* Arrays & Dictionary.swift */; };
 		CEA7E28D2C4E2C9B0079970B /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEA7E28C2C4E2C9B0079970B /* main.swift */; };
 /* End PBXBuildFile section */
 
@@ -25,8 +25,8 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		5D4F7CC52C4E74BB00324F7A /* structs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = structs.swift; sourceTree = "<group>"; };
-		5D4F7CC72C4E779F00324F7A /* arrays and Dicts..swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "arrays and Dicts..swift"; sourceTree = "<group>"; };
+		5D4F7CC92C4E7EDA00324F7A /* Class & Struct.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Class & Struct.swift"; sourceTree = "<group>"; };
+		5D4F7CCB2C4E7F1200324F7A /* Arrays & Dictionary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Arrays & Dictionary.swift"; sourceTree = "<group>"; };
 		CEA7E2892C4E2C9B0079970B /* 02-05 Airport Manager */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "02-05 Airport Manager"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CEA7E28C2C4E2C9B0079970B /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -62,8 +62,8 @@
 			isa = PBXGroup;
 			children = (
 				CEA7E28C2C4E2C9B0079970B /* main.swift */,
-				5D4F7CC72C4E779F00324F7A /* arrays and Dicts..swift */,
-				5D4F7CC52C4E74BB00324F7A /* structs.swift */,
+				5D4F7CCB2C4E7F1200324F7A /* Arrays & Dictionary.swift */,
+				5D4F7CC92C4E7EDA00324F7A /* Class & Struct.swift */,
 			);
 			path = "02-05 Airport Manager";
 			sourceTree = "<group>";
@@ -126,9 +126,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5D4F7CC82C4E779F00324F7A /* arrays and Dicts..swift in Sources */,
-				5D4F7CC62C4E74BB00324F7A /* structs.swift in Sources */,
+				5D4F7CCA2C4E7EDA00324F7A /* Class & Struct.swift in Sources */,
 				CEA7E28D2C4E2C9B0079970B /* main.swift in Sources */,
+				5D4F7CCC2C4E7F1200324F7A /* Arrays & Dictionary.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
