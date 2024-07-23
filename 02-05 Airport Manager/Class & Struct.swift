@@ -25,7 +25,7 @@ class Airplane {
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
 🛬 Gate: \(gate ?? "Already took off 🛫")
-------------------------
+--------------------------------
 """)
     }
 }
@@ -59,7 +59,7 @@ Type of Plane: Propeller-Plane
 👤 Passengers: \(passengers)
 🛬 Gate: \(gate ?? "Already took off 🛫")
 💠 Propellers: \(amountOfPropellers)
-------------------------
+-----------------------------
 """)
     }
 }
@@ -78,7 +78,67 @@ Type of Plane: Jet-Plane
 👤 Passengers: \(passengers)
 🛬 Gate: \(gate ?? "Already took off 🛫")
 ⚡️ Mach Power/Speed: Mach: \(machLevel)
-------------------------
+------------------------------
+""")
+    }
+}
+// ----- 2.3 Noch mehr Flugzeugtypen -----
+
+class JumobJet: JetPlane{
+    var serviceOnboard: String
+    
+    init(model: String, gate: String, serviceOnboard: String, machLevel:  Int) {
+        self.serviceOnboard = serviceOnboard
+        super.init(model: model, gate: gate, machLevel: machLevel)
+    }
+  final override func passengerCount () {
+        print("""
+Type of Plane: Jumbo-Jet
+🛩️ Plane Model: \(model.capitalized)
+👤 Passengers: \(passengers)
+🛬 Gate: \(gate ?? "Already took off 🛫")
+🍽️ Service: \(serviceOnboard)
+------------------------------
+""")
+    }
+}
+
+class LuxuryJet: JetPlane{
+    var serviceOnboard: String
+    var suitsOnboard: Int
+    
+    init(model: String, gate: String, serviceOnboard: String, machLevel:  Int, suitsOnboard: Int) {
+        self.serviceOnboard = serviceOnboard
+        self.suitsOnboard = suitsOnboard
+        super.init(model: model, gate: gate, machLevel: machLevel)
+    }
+    final override func passengerCount () {
+        print("""
+Type of Plane: Jumbo-Jet
+🛩️ Plane Model: \(model.capitalized)
+👤 Passengers: \(passengers)
+🛬 Gate: \(gate ?? "Already took off 🛫")
+🍽️ Service: \(serviceOnboard)
+🛌 Suits: \(suitsOnboard)
+------------------------------
+""")
+    }
+}
+
+
+
+// Joke
+class PaperAirplane: Airplane {
+    var amountOfPropellers: Int
+    
+    init(model: String, gate: String, amountOfPropellers: Int) {
+        self.amountOfPropellers = amountOfPropellers
+        super.init(model: model, gate: gate)}
+    override func passengerCount () {
+        print("""
+Type of Plane: Paper-Plane
+🛩️ Plane Model: \(model)
+-----------------------------
 """)
     }
 }
