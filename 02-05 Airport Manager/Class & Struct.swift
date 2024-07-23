@@ -44,8 +44,8 @@ struct Passenger {
 """)
     }
 }
-//######################################################
-
+// ----- 2.1 Weitere Flugzeugtypen -----
+// 2.1.1 + 2.2
 class PropellerPlane: Airplane{
     var amountOfPropellers: Int
     
@@ -54,6 +54,7 @@ class PropellerPlane: Airplane{
         super.init(model: model, gate: gate)}
     override func passengerCount () {
         print("""
+Type of Plane: Propeller-Plane
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
 🛬 Gate: \(gate ?? "Already took off 🛫")
@@ -62,8 +63,7 @@ class PropellerPlane: Airplane{
 """)
     }
 }
-//######################################################
-
+// 2.1.2 + 2.2
 class JetPlane: Airplane{
     var machLevel: Int
     
@@ -73,13 +73,12 @@ class JetPlane: Airplane{
     }
     override func passengerCount () {
         print("""
+Type of Plane: Jet-Plane
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
 🛬 Gate: \(gate ?? "Already took off 🛫")
-⚡️ Mach Power/Speed: \(machLevel)
+⚡️ Mach Power/Speed: Mach: \(machLevel)
 ------------------------
 """)
     }
-    
-    
 }
