@@ -90,7 +90,7 @@ Type of Plane: Propeller-Plane
 🛬 Gate: \(gate ?? "Already took off 🛫")
 💠 Propellers: \(amountOfPropellers)
 -----------------------------
-""")
+""".tab())
     }
 }
 // 2.1.2 + 2.2
@@ -111,7 +111,7 @@ Type of Plane: Jet-Plane
 🛬 Gate: \(gate ?? "Already took off 🛫")
 ⚡️ Mach Power/Speed: Mach: \(machLevel)
 ------------------------------
-""")
+""".tab())
     }
 }
 // ----- 2.3 Noch mehr Flugzeugtypen -----
@@ -134,7 +134,7 @@ Type of Plane: Jumbo-Jet
 🍽️ Service: \(serviceOnboard)
 ⚡️ Mach Power/Speed: Mach: \(machLevel)
 ------------------------------
-""")
+""".tab())
     }
 }
 
@@ -149,7 +149,7 @@ class LuxuryJet: JetPlane{
     }
     final override func airplaneDetails () {
         print("""
-Type of Plane: Jumbo-Jet
+Type of Plane: Luxury-Jet
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
 💺 Maximum Seats: \(passengersMaximum)
@@ -159,7 +159,7 @@ Type of Plane: Jumbo-Jet
 🛌 Suits: \(suitsOnboard)
 ⚡️ Mach Power/Speed: Mach: \(machLevel)
 ------------------------------
-""")
+""".tab())
     }
 }
 
@@ -171,7 +171,7 @@ class waterPlane: PropellerPlane{
         super.init(model: model, passengers: passengers, gate: gate, amountOfPropellers: amountOfPropellers, passengersMaximum: passengersMaximum, crewmembers: crewmembers)}
     override func airplaneDetails () {
         print("""
-Type of Plane: Propeller-Plane
+Type of Plane: Water-Plane
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
 💺 Maximum Seats: \(passengersMaximum)
@@ -180,7 +180,7 @@ Type of Plane: Propeller-Plane
 💠 Propellers: \(amountOfPropellers)
 🌊 Can land on Water: \(ableToLandOnWater)
 -----------------------------
-""")
+""".tab())
     }
 }
 
@@ -196,7 +196,7 @@ class PaperAirplane: Airplane {
 Type of Plane: Paper-Plane
 🛩️ Plane Model: \(model)
 -----------------------------
-""")
+""".tab())
     }
 }
 
@@ -220,7 +220,7 @@ Type of Plane: Commercial-Jet
 🛌 Suits: \(suitsOnBoard)
 ⚡️ Mach Power/Speed: Mach: \(machLevel)
 ------------------------------
-""")
+""".tab())
     }
 }
 
@@ -232,7 +232,7 @@ class CargoPlane: PropellerPlane{
         super.init(model: model, passengers: passengers, gate: gate, amountOfPropellers: amountOfPropellers, passengersMaximum: passengersMaximum, crewmembers: crewmembers)}
     override func airplaneDetails () {
         print("""
-Type of Plane: Propeller-Plane
+Type of Plane: Cargo-Plane
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
 💺 Maximum Seats: \(passengersMaximum)
@@ -241,7 +241,7 @@ Type of Plane: Propeller-Plane
 💠 Propellers: \(amountOfPropellers)
 🌊 Can land on Water: \(ableToLandOnWater)
 -----------------------------
-""")
+""".tab())
     }
 }
 

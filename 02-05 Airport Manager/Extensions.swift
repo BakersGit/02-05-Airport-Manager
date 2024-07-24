@@ -12,8 +12,13 @@ The Flight '\(model)' is ready to take off!
 """)
     }
 }
+
+// --------------------
+
 extension String {
     func tab() -> String {
         return "   " + self
     }
 }
+
+// --------------------

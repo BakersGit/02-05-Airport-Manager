@@ -33,11 +33,9 @@ print("""
 
 """)
 luxuryJet1.passengers = 60
-basicJet1.passengers = 250
-JumbooJet1.passengers = 300
+
 luxuryJet1.airplaneDetails()
-basicJet1.airplaneDetails()
-JumbooJet1.airplaneDetails()
+
 
 //1.4.2// 1.4.3
 for airplane in frankfurtAirport {
