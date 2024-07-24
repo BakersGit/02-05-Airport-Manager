@@ -1,7 +1,6 @@
 //  main.swift
 //  02-05 Airport Manager
 //  Created by Fabian Moreno on 22.07.24.
-
 import Foundation
 
 // ----- 1.2 Flugzeug modellieren -----
@@ -35,7 +34,6 @@ print("""
 luxuryJet1.passengers = 60
 
 luxuryJet1.airplaneDetails()
-
 
 //1.4.2// 1.4.3
 for airplane in frankfurtAirport {
