@@ -6,15 +6,15 @@ import Foundation
 
 // ----- 1.2 Flugzeug modellieren -----
 // 1.2.2
-var luxuryJet1 = LuxuryJet(model: "A380", gate: "Gate 1", serviceOnboard: "Full", machLevel: 2, suitsOnboard: 6, passengersMaximum: 50)
-var basicJet1 = CommercialJet(model: "B747", gate: "Gate 2", serviceOnboard: "Basic", machLevel: 2, passengersMaximum: 350)
-var JumbooJet1 = JumobJet(model: "A321", gate: "", serviceOnboard: "Standard", machLevel: 1, passengersMaximum: 1000)
-var propellerPlane1 = PropellerPlane(model: "Antonov-22", gate: "Gate 3", amountOfPropellers: 4, passengersMaximum: 120)
-var propellerPlane2 = waterPlane(model: "Air-13", gate: "Gate 4", ableToLandOnWater: true, amountOfPropellers: 2, passengersMaximum: 10)
-var jetPlane1 = CommercialJet(model: "SI-89", gate: "5", serviceOnboard: "Full", machLevel: 3, passengersMaximum: 300)
-var jetPlane2 = CommercialJet(model: "PX-3", gate: "6", serviceOnboard: "Basic", machLevel: 3, passengersMaximum: 250)
-var paperCraft1 = PaperAirplane(model: "Din-A4", gate: "", amountOfPropellers: 0, passengersMaximum: 0)
-var cargoPlane1 = CargoPlane(model: "Sixe-16", gate: "4", ableToLandOnWater: true, amountOfPropellers: 4, passengersMaximum: 50)
+var luxuryJet1 = LuxuryJet(model: "A380", passengers: 0, gate: "Gate 1", serviceOnboard: "Full", machLevel: 2, suitsOnboard: 6, passengersMaximum: 50, crewmembers: 4)
+var basicJet1 = CommercialJet(model: "B747", passengers: 0, gate: "Gate 2", serviceOnboard: "Basic", machLevel: 2, passengersMaximum: 350, crewmembers: 6)
+var JumbooJet1 = JumobJet(model: "A321", passengers: 0, gate: "", serviceOnboard: "Standard", machLevel: 1, passengersMaximum: 1000, crewmembers: 12)
+var propellerPlane1 = PropellerPlane(model: "Antonov-22", passengers: 0, gate: "Gate 3", amountOfPropellers: 4, passengersMaximum: 120, crewmembers: 2)
+var propellerPlane2 = waterPlane(model: "Air-13", passengers: 0, gate: "Gate 4", ableToLandOnWater: true, amountOfPropellers: 2, passengersMaximum: 10, crewmembers: 4)
+var jetPlane1 = CommercialJet(model: "SI-89", passengers: 0, gate: "5", serviceOnboard: "Full", machLevel: 3, passengersMaximum: 300, crewmembers: 6)
+var jetPlane2 = CommercialJet(model: "PX-3", passengers: 0, gate: "6", serviceOnboard: "Basic", machLevel: 3, passengersMaximum: 250, crewmembers: 6)
+var paperCraft1 = PaperAirplane(model: "Din-A4", passengers: 0, gate: "", amountOfPropellers: 0, passengersMaximum: 0, crewmembers: 0)
+var cargoPlane1 = CargoPlane(model: "Sixe-16", passengers: 0, gate: "4", ableToLandOnWater: true, amountOfPropellers: 4, passengersMaximum: 50, crewmembers: 2)
 
 // ----- 1.3 Flughafen Array -----
 // 1.3.1
@@ -32,7 +32,7 @@ print("""
 *********💺Boarding💺*********
 
 """)
-luxuryJet1.passengers = 100
+luxuryJet1.passengers = 60
 basicJet1.passengers = 250
 JumbooJet1.passengers = 300
 luxuryJet1.airplaneDetails()
@@ -53,3 +53,7 @@ let passenger4: Passenger = Passenger(passengerName: "Paul Protz", bookedAirplan
 
 passenger1.boardingPass()
 passenger4.boardingPass()
+
+luxuryJet1.airplaneDetails()
+luxuryJet1.totalPassengers = luxuryJet1.crewmembers + luxuryJet1.passengers
+
