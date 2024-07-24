@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		5D4F7CCA2C4E7EDA00324F7A /* Class & Struct.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4F7CC92C4E7EDA00324F7A /* Class & Struct.swift */; };
 		5D4F7CCC2C4E7F1200324F7A /* Arrays & Dictionary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4F7CCB2C4E7F1200324F7A /* Arrays & Dictionary.swift */; };
+		5DD12DD02C4FD4C300F632CC /* Airport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DD12DCF2C4FD4C300F632CC /* Airport.swift */; };
 		CEA7E28D2C4E2C9B0079970B /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEA7E28C2C4E2C9B0079970B /* main.swift */; };
 /* End PBXBuildFile section */
 
@@ -27,6 +28,7 @@
 /* Begin PBXFileReference section */
 		5D4F7CC92C4E7EDA00324F7A /* Class & Struct.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Class & Struct.swift"; sourceTree = "<group>"; };
 		5D4F7CCB2C4E7F1200324F7A /* Arrays & Dictionary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Arrays & Dictionary.swift"; sourceTree = "<group>"; };
+		5DD12DCF2C4FD4C300F632CC /* Airport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Airport.swift; sourceTree = "<group>"; };
 		CEA7E2892C4E2C9B0079970B /* 02-05 Airport Manager */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "02-05 Airport Manager"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CEA7E28C2C4E2C9B0079970B /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -62,6 +64,7 @@
 			isa = PBXGroup;
 			children = (
 				CEA7E28C2C4E2C9B0079970B /* main.swift */,
+				5DD12DCF2C4FD4C300F632CC /* Airport.swift */,
 				5D4F7CCB2C4E7F1200324F7A /* Arrays & Dictionary.swift */,
 				5D4F7CC92C4E7EDA00324F7A /* Class & Struct.swift */,
 			);
@@ -127,6 +130,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				5D4F7CCA2C4E7EDA00324F7A /* Class & Struct.swift in Sources */,
+				5DD12DD02C4FD4C300F632CC /* Airport.swift in Sources */,
 				CEA7E28D2C4E2C9B0079970B /* main.swift in Sources */,
 				5D4F7CCC2C4E7F1200324F7A /* Arrays & Dictionary.swift in Sources */,
 			);

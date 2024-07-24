@@ -6,26 +6,23 @@ import Foundation
 
 // ----- 1.2 Flugzeug modellieren -----
 // 1.2.2
-var airplane1 = Airplane(model: "A380", gate: "Gate 1")
-var airplane2 = Airplane(model: "B747", gate: "Gate 2")
-var airplane3 = Airplane(model: "A321", gate: "")
-var propellerPlane1 = PropellerPlane(model: "Antonov-22", gate: "Gate 3", amountOfPropellers: 4)
-var propellerPlane2 = PropellerPlane(model: "Air-13", gate: "Gate 4", amountOfPropellers: 1)
-var jetPlane1 = JetPlane(model: "SI-89", gate: "5", machLevel: 3)
-var jetPlane2 = JetPlane(model: "PX-3", gate: "6", machLevel: 3)
+var luxuryJet1 = LuxuryJet(model: "A380", gate: "Gate 1", serviceOnboard: "Full", machLevel: 2, suitsOnboard: 6, passengersMaximum: 50)
+var basicJet1 = CommercialJet(model: "B747", gate: "Gate 2", serviceOnboard: "Basic", machLevel: 2, passengersMaximum: 350)
+var JumbooJet1 = JumobJet(model: "A321", gate: "", serviceOnboard: "Standard", machLevel: 1, passengersMaximum: 1000)
+var propellerPlane1 = PropellerPlane(model: "Antonov-22", gate: "Gate 3", amountOfPropellers: 4, passengersMaximum: 120)
+var propellerPlane2 = waterPlane(model: "Air-13", gate: "Gate 4", ableToLandOnWater: true, amountOfPropellers: 2, passengersMaximum: 10)
+var jetPlane1 = CommercialJet(model: "SI-89", gate: "5", serviceOnboard: "Full", machLevel: 3, passengersMaximum: 300)
+var jetPlane2 = CommercialJet(model: "PX-3", gate: "6", serviceOnboard: "Basic", machLevel: 3, passengersMaximum: 250)
+var paperCraft1 = PaperAirplane(model: "Din-A4", gate: "", amountOfPropellers: 0, passengersMaximum: 0)
+var cargoPlane1 = CargoPlane(model: "Sixe-16", gate: "4", ableToLandOnWater: true, amountOfPropellers: 4, passengersMaximum: 50)
 
 // ----- 1.3 Flughafen Array -----
 // 1.3.1
-let frankfurtAirport: [Airplane] = [airplane1, airplane2, airplane3, propellerPlane1, propellerPlane2, jetPlane1, jetPlane2]
+let frankfurtAirport: [Airplane] = [luxuryJet1, basicJet1, JumbooJet1, propellerPlane1, propellerPlane2, jetPlane1, jetPlane2, cargoPlane1, paperCraft1]
 
-/* Alternative
- let frankfurt1: [PropellerPlane] = [propellerPlane1, propellerPlane2]
-let frankfurt2: [JetPlane] = [jetPlane1, jetPlane2]
-let frankfurtAllPlanes: [Any] = frankfurt + frankfurt1 + frankfurt2
- */
 // 1.3.2
 for airplane in frankfurtAirport {
-    airplane.passengerCount()
+    airplane.airplaneDetails()
 }
 
 // ----- 1.4 Boarding -----
@@ -35,16 +32,16 @@ print("""
 *********💺Boarding💺*********
 
 """)
-airplane1.passengers = 100
-airplane2.passengers = 250
-airplane3.passengers = 300
-airplane1.passengerCount()
-airplane2.passengerCount()
-airplane3.passengerCount()
+luxuryJet1.passengers = 100
+basicJet1.passengers = 250
+JumbooJet1.passengers = 300
+luxuryJet1.airplaneDetails()
+basicJet1.airplaneDetails()
+JumbooJet1.airplaneDetails()
 
 //1.4.2// 1.4.3
 for airplane in frankfurtAirport {
-    airplane.passengerCount()
+    airplane.airplaneDetails()
 }
 
 // Der Struct ist ein Wertetyp, welcher in das Array hinein kopiert wird. Folglich sind die Daten direkt in den Instanzen enthalten. Daher können wir so nicht direkt auf diese Daten zugreifen. Hierfür müsste man den Referenztyp "Class" nutzen um so direkt darauf zugreifen zu können. Der Referenztyp weist im vergleich zum Wertetyp direkt auf die tatsächlichen Daten. Er erhält daher keine Daten, sondern greift auf die Speicheradresse direkt zu.
@@ -53,7 +50,7 @@ for airplane in frankfurtAirport {
 let passenger1: Passenger = Passenger(passengerName: "Felix Flieger", bookedAirplane: frankfurtAirport[2])
 let passenger2: Passenger = Passenger(passengerName: "Max Muster", bookedAirplane: frankfurtAirport[1])
 let passenger3: Passenger = Passenger(passengerName: "Markus Mörder", bookedAirplane: frankfurtAirport[0])
-let passenger4: Passenger = Passenger(passengerName: "Paul Protz", bookedAirplane: airplane1)
+let passenger4: Passenger = Passenger(passengerName: "Paul Protz", bookedAirplane: luxuryJet1)
 
 passenger1.boardingPass()
 passenger4.boardingPass()
