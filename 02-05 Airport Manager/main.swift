@@ -46,7 +46,6 @@ for airplane in frankfurtAirport {
 
 // Der Struct ist ein Wertetyp, welcher in das Array hinein kopiert wird. Folglich sind die Daten direkt in den Instanzen enthalten. Daher können wir so nicht direkt auf diese Daten zugreifen. Hierfür müsste man den Referenztyp "Class" nutzen um so direkt darauf zugreifen zu können. Der Referenztyp weist im vergleich zum Wertetyp direkt auf die tatsächlichen Daten. Er erhält daher keine Daten, sondern greift auf die Speicheradresse direkt zu.
 
-
 let passenger1: Passenger = Passenger(passengerName: "Felix Flieger", bookedAirplane: frankfurtAirport[2])
 let passenger2: Passenger = Passenger(passengerName: "Max Muster", bookedAirplane: frankfurtAirport[1])
 let passenger3: Passenger = Passenger(passengerName: "Markus Mörder", bookedAirplane: frankfurtAirport[0])

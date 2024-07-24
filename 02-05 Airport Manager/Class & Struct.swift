@@ -64,6 +64,7 @@ class PropellerPlane: Airplane{
 Type of Plane: Propeller-Plane
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
+💺 Maximum Seats: \(passengersMaximum)
 🛬 Gate: \(gate ?? "Already took off 🛫")
 💠 Propellers: \(amountOfPropellers)
 -----------------------------
@@ -83,6 +84,7 @@ class JetPlane: Airplane{
 Type of Plane: Jet-Plane
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
+💺 Maximum Seats: \(passengersMaximum)
 🛬 Gate: \(gate ?? "Already took off 🛫")
 ⚡️ Mach Power/Speed: Mach: \(machLevel)
 ------------------------------
@@ -103,6 +105,7 @@ class JumobJet: JetPlane{
 Type of Plane: Jumbo-Jet
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
+💺 Maximum Seats: \(passengersMaximum)
 🛬 Gate: \(gate ?? "Already took off 🛫")
 🍽️ Service: \(serviceOnboard)
 ------------------------------
@@ -124,6 +127,7 @@ class LuxuryJet: JetPlane{
 Type of Plane: Jumbo-Jet
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
+💺 Maximum Seats: \(passengersMaximum)
 🛬 Gate: \(gate ?? "Already took off 🛫")
 🍽️ Service: \(serviceOnboard)
 🛌 Suits: \(suitsOnboard)
@@ -143,6 +147,7 @@ class waterPlane: PropellerPlane{
 Type of Plane: Propeller-Plane
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
+💺 Maximum Seats: \(passengersMaximum)
 🛬 Gate: \(gate ?? "Already took off 🛫")
 💠 Propellers: \(amountOfPropellers)
 🌊 Can land on Water: \(ableToLandOnWater)
@@ -180,6 +185,7 @@ class CommercialJet: JetPlane{
 Type of Plane: Commercial-Jet
 🛩️ Plane Model: \(model.capitalized)
 👤 Passengers: \(passengers)
+💺 Maximum Seats: \(passengersMaximum)
 🛬 Gate: \(gate ?? "Already took off 🛫")
 🍽️ Service: \(serviceOnboard)
 🛌 Suits: \(suitsOnBoard)
@@ -198,6 +204,8 @@ class CargoPlane: PropellerPlane{
         print("""
 Type of Plane: Propeller-Plane
 🛩️ Plane Model: \(model.capitalized)
+👤 Passengers: \(passengers)
+💺 Maximum Seats: \(passengersMaximum)
 🛬 Gate: \(gate ?? "Already took off 🛫")
 💠 Propellers: \(amountOfPropellers)
 🌊 Can land on Water: \(ableToLandOnWater)
