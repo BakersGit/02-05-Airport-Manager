@@ -11,6 +11,7 @@
 		5D2F7E612C51375C001952E2 /* Planes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D2F7E602C51375C001952E2 /* Planes.swift */; };
 		5D2F7E632C513769001952E2 /* Passenger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D2F7E622C513769001952E2 /* Passenger.swift */; };
 		5D8D2EB12C5264F600AAC14C /* Protocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D8D2EB02C5264F600AAC14C /* Protocols.swift */; };
+		5D8D2EB52C526ED200AAC14C /* Transportation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D8D2EB42C526ED200AAC14C /* Transportation.swift */; };
 		5DD12DD02C4FD4C300F632CC /* Airport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DD12DCF2C4FD4C300F632CC /* Airport.swift */; };
 		CEA7E28D2C4E2C9B0079970B /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEA7E28C2C4E2C9B0079970B /* main.swift */; };
 /* End PBXBuildFile section */
@@ -32,6 +33,7 @@
 		5D2F7E602C51375C001952E2 /* Planes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Planes.swift; sourceTree = "<group>"; };
 		5D2F7E622C513769001952E2 /* Passenger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Passenger.swift; sourceTree = "<group>"; };
 		5D8D2EB02C5264F600AAC14C /* Protocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Protocols.swift; sourceTree = "<group>"; };
+		5D8D2EB42C526ED200AAC14C /* Transportation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transportation.swift; sourceTree = "<group>"; };
 		5DD12DCF2C4FD4C300F632CC /* Airport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Airport.swift; sourceTree = "<group>"; };
 		CEA7E2892C4E2C9B0079970B /* 02-05 Airport Manager */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "02-05 Airport Manager"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CEA7E28C2C4E2C9B0079970B /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
@@ -68,6 +70,7 @@
 			isa = PBXGroup;
 			children = (
 				CEA7E28C2C4E2C9B0079970B /* main.swift */,
+				5D8D2EB42C526ED200AAC14C /* Transportation.swift */,
 				5D8D2EB02C5264F600AAC14C /* Protocols.swift */,
 				5D2F7E622C513769001952E2 /* Passenger.swift */,
 				5D2F7E602C51375C001952E2 /* Planes.swift */,
@@ -141,6 +144,7 @@
 				5D8D2EB12C5264F600AAC14C /* Protocols.swift in Sources */,
 				5DD12DD02C4FD4C300F632CC /* Airport.swift in Sources */,
 				CEA7E28D2C4E2C9B0079970B /* main.swift in Sources */,
+				5D8D2EB52C526ED200AAC14C /* Transportation.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

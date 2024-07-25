@@ -8,3 +8,9 @@ protocol departed {
     var departed: Bool {get set}
     func startSequence ()
     func landingSequence ()}
+
+protocol Transportation {
+    var passengerName: String {get}
+    var arrivalTime: String {get}
+    func arrival ()
+}

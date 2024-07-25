@@ -56,3 +56,17 @@ luxuryJet1.totalPassengers = luxuryJet1.crewmembers + luxuryJet1.passengers
 luxuryJet1.landingSequence()
 luxuryJet1.startSequence()
 luxuryJet1.startSequence()
+
+var taxi1 = Taxi(taxiNumber: 1111, passengerName: "Igor", arrivalTime: "18:00")
+var train1 = Train(trainModel: "ICE", passengerName: "Mark", arrivalTime: "14:23")
+
+func departureTaxi (Taxi:Taxi) {
+    print("""
+-----Passager arrived!-----
+Passenger:\(Taxi.passengerName)
+Taxi: \(Taxi.taxiNumber)
+""")
+}
+
+train1.arrival()
+taxi1.arrival()
