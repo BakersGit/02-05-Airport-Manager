@@ -7,20 +7,43 @@
 
 import Foundation
 //------------------------------------------ 1.PrimaryClass AirPlane -----------------------------------------
-class Airplane {
+class Airplane: departed {
+    func startSequence() {
+        if departed == true {
+            print("🛫The Flight already took off🛫")
+        }else {
+            departed = true
+            print("🛫The Flight is taking off🛫")
+
+        }
+    }
+    
+    func landingSequence() {
+     
+        if departed == false {
+            print("🛬The Flight already landed🛬")
+        }else {
+            departed = false
+            print("🛬The Flight is landing🛬")
+
+
+        }
+    }
+    
     var model : String
     var passengers: Int = 0
     var passengersMaximum: Int
     var crewmembers: Int
     var gate: String?
+    var departed: Bool = false
     
-    
-    init(model: String, passengers: Int, gate: String, passengersMaximum: Int, crewmembers: Int){
+    init(model: String, passengers: Int, gate: String, passengersMaximum: Int, crewmembers: Int, departed: Bool){
         self.model = model
         self.passengers = passengers
         self.gate = gate
         self.passengersMaximum = passengersMaximum
         self.crewmembers = crewmembers
+        self.departed = departed
         
     }
     func airplaneDetails () {
@@ -45,7 +68,7 @@ class Airplane {
             return self.crewmembers + self.passengers
         } set {
             if totalPassengers <= self.passengersMaximum{
-                self.passengers = newValue - self.crewmembers
+            self.passengers = newValue - self.crewmembers
             } else {
                 print("❗️The Maximum Capacity of Passengers has been exceeded❗️")
             }
@@ -58,9 +81,9 @@ class Airplane {
 class PropellerPlane: Airplane{
     var amountOfPropellers: Int
     
-    init(model: String, passengers: Int, gate: String, amountOfPropellers: Int, passengersMaximum: Int, crewmembers: Int) {
+    init(model: String, passengers: Int, gate: String, amountOfPropellers: Int, passengersMaximum: Int, crewmembers: Int, departed: Bool) {
         self.amountOfPropellers = amountOfPropellers
-        super.init(model: model, passengers: passengers, gate: gate, passengersMaximum: passengersMaximum, crewmembers: crewmembers)}
+        super.init(model: model, passengers: passengers, gate: gate, passengersMaximum: passengersMaximum, crewmembers: crewmembers, departed: departed)}
     override func airplaneDetails () {
         print("""
 Type of Plane: Propeller-Plane
@@ -80,9 +103,9 @@ Type of Plane: Propeller-Plane
 class JetPlane: Airplane{
     var machLevel: Int
     
-    init(model: String, passengers: Int, gate: String, machLevel:  Int, passengersMaximum: Int, crewmembers: Int) {
+    init(model: String, passengers: Int, gate: String, machLevel:  Int, passengersMaximum: Int, crewmembers: Int, departed: Bool) {
         self.machLevel = machLevel
-        super.init(model: model,passengers: passengers, gate: gate, passengersMaximum: passengersMaximum,crewmembers: crewmembers)
+        super.init(model: model,passengers: passengers, gate: gate, passengersMaximum: passengersMaximum,crewmembers: crewmembers, departed: departed)
     }
     override func airplaneDetails () {
         print("""
@@ -103,9 +126,9 @@ Type of Plane: Jet-Plane
 class JumobJet: JetPlane{
     var serviceOnboard: String
     
-    init(model: String, passengers: Int, gate: String, serviceOnboard: String, machLevel:  Int, passengersMaximum: Int, crewmembers: Int) {
+    init(model: String, passengers: Int, gate: String, serviceOnboard: String, machLevel:  Int, passengersMaximum: Int, crewmembers: Int, departed: Bool) {
         self.serviceOnboard = serviceOnboard
-        super.init(model: model, passengers: passengers, gate: gate, machLevel: machLevel, passengersMaximum: passengersMaximum, crewmembers: crewmembers)
+        super.init(model: model, passengers: passengers, gate: gate, machLevel: machLevel, passengersMaximum: passengersMaximum, crewmembers: crewmembers, departed: departed)
     }
     final override func airplaneDetails () {
         print("""
@@ -127,10 +150,10 @@ class LuxuryJet: JetPlane{
     var serviceOnboard: String
     var suitsOnboard: Int
     
-    init(model: String, passengers: Int, gate: String, serviceOnboard: String, machLevel:  Int, suitsOnboard: Int, passengersMaximum: Int, crewmembers: Int) {
+    init(model: String, passengers: Int, gate: String, serviceOnboard: String, machLevel:  Int, suitsOnboard: Int, passengersMaximum: Int, crewmembers: Int, departed: Bool) {
         self.serviceOnboard = serviceOnboard
         self.suitsOnboard = suitsOnboard
-        super.init(model: model, passengers: passengers, gate: gate, machLevel: machLevel, passengersMaximum: passengersMaximum, crewmembers: crewmembers)
+        super.init(model: model, passengers: passengers, gate: gate, machLevel: machLevel, passengersMaximum: passengersMaximum, crewmembers: crewmembers, departed: departed)
     }
     final override func airplaneDetails () {
         print("""
@@ -153,9 +176,9 @@ class CommercialJet: JetPlane{
     var serviceOnboard: String
     var suitsOnBoard: Bool = false
     
-    init(model: String, passengers: Int, gate: String, serviceOnboard: String, machLevel:  Int, passengersMaximum: Int, crewmembers: Int) {
+    init(model: String, passengers: Int, gate: String, serviceOnboard: String, machLevel:  Int, passengersMaximum: Int, crewmembers: Int, departed: Bool) {
         self.serviceOnboard = serviceOnboard
-        super.init(model: model, passengers: passengers, gate: gate, machLevel: machLevel, passengersMaximum: passengersMaximum, crewmembers: crewmembers)
+        super.init(model: model, passengers: passengers, gate: gate, machLevel: machLevel, passengersMaximum: passengersMaximum, crewmembers: crewmembers, departed: departed)
     }
     final override func airplaneDetails () {
         print("""
@@ -177,9 +200,9 @@ Type of Plane: Commercial-Jet
 class waterPlane: PropellerPlane{
     var ableToLandOnWater: Bool
     
-    init(model: String, passengers: Int, gate: String, ableToLandOnWater: Bool, amountOfPropellers: Int, passengersMaximum: Int, crewmembers: Int) {
+    init(model: String, passengers: Int, gate: String, ableToLandOnWater: Bool, amountOfPropellers: Int, passengersMaximum: Int, crewmembers: Int, departed: Bool) {
         self.ableToLandOnWater = ableToLandOnWater
-        super.init(model: model, passengers: passengers, gate: gate, amountOfPropellers: amountOfPropellers, passengersMaximum: passengersMaximum, crewmembers: crewmembers)}
+        super.init(model: model, passengers: passengers, gate: gate, amountOfPropellers: amountOfPropellers, passengersMaximum: passengersMaximum, crewmembers: crewmembers, departed: departed)}
     override func airplaneDetails () {
         print("""
 Type of Plane: Water-Plane
@@ -199,9 +222,9 @@ Type of Plane: Water-Plane
 class CargoPlane: PropellerPlane{
     var ableToLandOnWater: Bool
     
-    init(model: String, passengers: Int, gate: String, ableToLandOnWater: Bool, amountOfPropellers: Int, passengersMaximum: Int,  crewmembers: Int) {
+    init(model: String, passengers: Int, gate: String, ableToLandOnWater: Bool, amountOfPropellers: Int, passengersMaximum: Int,  crewmembers: Int, departed: Bool) {
         self.ableToLandOnWater = ableToLandOnWater
-        super.init(model: model, passengers: passengers, gate: gate, amountOfPropellers: amountOfPropellers, passengersMaximum: passengersMaximum, crewmembers: crewmembers)}
+        super.init(model: model, passengers: passengers, gate: gate, amountOfPropellers: amountOfPropellers, passengersMaximum: passengersMaximum, crewmembers: crewmembers, departed: departed)}
     override func airplaneDetails () {
         print("""
 Type of Plane: Cargo-Plane
@@ -222,9 +245,9 @@ Type of Plane: Cargo-Plane
 class PaperAirplane: Airplane {
     var amountOfPropellers: Int
     
-    init(model: String, passengers: Int, gate: String, amountOfPropellers: Int, passengersMaximum: Int,  crewmembers: Int) {
+    init(model: String, passengers: Int, gate: String, amountOfPropellers: Int, passengersMaximum: Int,  crewmembers: Int, departed: Bool) {
         self.amountOfPropellers = amountOfPropellers
-        super.init(model: model, passengers: passengers, gate: gate, passengersMaximum: passengersMaximum, crewmembers: crewmembers)}
+        super.init(model: model, passengers: passengers, gate: gate, passengersMaximum: passengersMaximum, crewmembers: crewmembers, departed: departed)}
     override func airplaneDetails () {
         print("""
 Type of Plane: Paper-Plane
